@@ -1,4 +1,4 @@
-Adapted from [Franka Doc] (https://frankaemika.github.io/docs/installation_linux.html#setting-up-the-real-time-kernel)
+Adapted from [Franka Doc](https://frankaemika.github.io/docs/installation_linux.html#setting-up-the-real-time-kernel)
 ## Dependencies and Preparations
 
 Install dependencies
