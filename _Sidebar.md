@@ -28,5 +28,5 @@
   <summary>Codes</summary>
 
   * [GMR](https://github.com/AlexanderFabisch/gmr)
-  * [Code 2]
+  * [DS-OPT](https://github.com/nbfigueroa/ds-opt)
 </details>
