@@ -7,3 +7,4 @@
 | figueroa-lab-5     | TBD (Realsense Cameras) | TBD | 
 | figueroa-lab-6     | TBD (Hardcore GPU processing) | TBD | ### 
 
+**TODO**: Verify that table corresponds to real configuration.
