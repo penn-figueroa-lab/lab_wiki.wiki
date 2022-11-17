@@ -20,10 +20,6 @@
 
   * [Real Time Kernel Patch in Ubuntu](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Real-Time-Kernel-Patch-in-Ubuntu)
   * [Git Introduction and Setup](https://github.com/epfl-lasa/wiki/wiki/Git-Introduction-and-Setup)
-
-
-  <summary>Best Practices</summary>
-
   * [General Coding Tips](https://github.com/epfl-lasa/wiki/wiki/Code)
   * [Git Best Practices](https://github.com/epfl-lasa/wiki/wiki/Git-Best-Practices)
   * [C++ Style Guide and Tips](https://github.com/epfl-lasa/wiki/wiki/CPP-Style-Guide-and-Recommendations)
