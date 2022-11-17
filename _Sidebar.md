@@ -9,12 +9,11 @@
   * [Robotiq Force Torque Sensors](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Robotiq-Force-Torque-Sensors)
   * [Robotiq Gripper](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Robotiq-Gripper)
 
-<details>
+
   <summary>Softwares</summary>
 
   * [Softwares 1]
   * [Softwares 2]
-</details>
 
 
   <summary>Tutorials</summary>
