@@ -16,15 +16,23 @@
   * [Softwares 2]
 </details>
 
-<details>
+
   <summary>Tutorials</summary>
 
   * [Real Time Kernel Patch in Ubuntu](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Real-Time-Kernel-Patch-in-Ubuntu)
-</details>
+  * [Git Introduction and Setup](https://github.com/epfl-lasa/wiki/wiki/Git-Introduction-and-Setup)
 
-<details>
+
+  <summary>Best Practices</summary>
+  * [General Coding Tips](https://github.com/epfl-lasa/wiki/wiki/Code)
+  * [Git Best Practices](https://github.com/epfl-lasa/wiki/wiki/Git-Best-Practices)
+  * [C++ Style Guide and Tips](https://github.com/epfl-lasa/wiki/wiki/CPP-Style-Guide-and-Recommendations)
+  * [MATLAB Style Guide and Tips](https://github.com/epfl-lasa/wiki/wiki/MATLAB-Style-Guide)
+  * [Python Style Guide and Tips](https://github.com/epfl-lasa/wiki/wiki/Python)
+  * [Python based ROS Packages](http://www.artificialhumancompanions.com/structure-python-based-ros-package/)
+
   <summary>Codes</summary>
 
-  * [GMR](https://github.com/AlexanderFabisch/gmr)
-  * [DS-OPT](https://github.com/nbfigueroa/ds-opt)
-</details>
+  * [gmr](https://github.com/AlexanderFabisch/gmr)
+  * [phys-gmm](https://github.com/nbfigueroa/phys-gmm)
+  * [ds-opt](https://github.com/nbfigueroa/ds-opt)
