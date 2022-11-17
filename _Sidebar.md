@@ -23,6 +23,7 @@
 
 
   <summary>Best Practices</summary>
+
   * [General Coding Tips](https://github.com/epfl-lasa/wiki/wiki/Code)
   * [Git Best Practices](https://github.com/epfl-lasa/wiki/wiki/Git-Best-Practices)
   * [C++ Style Guide and Tips](https://github.com/epfl-lasa/wiki/wiki/CPP-Style-Guide-and-Recommendations)
