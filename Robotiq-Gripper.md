@@ -1,6 +1,5 @@
 **TODO**: These are instructions that I wrote for an older version of the gripper at MIT, must be verified and tested.
 
-# Robotiq gripper
 The robotiq gripper is controlled over tcp with a regular network cable to the controller. You can set gripping force, speed etc. 
 
 You can use it either as a on/off gripper or move both fingers to a specific position, in incremental values in the interval (0-255), where 255 is completely closed. 
