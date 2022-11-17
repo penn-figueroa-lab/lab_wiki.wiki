@@ -1,5 +1,4 @@
 ## Navigation Bar
-<details>
   <summary>Hardwares</summary>
 
   * [Computers in the Lab](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Computers-in-the-Lab)
@@ -9,7 +8,6 @@
   * [RealSense D435 Camera](https://github.com/penn-figueroa-lab/lab_wiki/wiki/RealSense-D435-Camera)
   * [Robotiq Force Torque Sensors](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Robotiq-Force-Torque-Sensors)
   * [Robotiq Gripper](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Robotiq-Gripper)
-</details>
 
 <details>
   <summary>Softwares</summary>
