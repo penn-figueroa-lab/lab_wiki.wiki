@@ -37,6 +37,6 @@
 
   * [Robot Modeling & Control]
   * [Machine Learning & Robot Learning]
-  * [Safety in HRI]
+  * [Safety in Robotics & HRI]
 
 
