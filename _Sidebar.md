@@ -36,7 +36,7 @@
   <summary>Resources</summary>
 
   * [Robot Modeling & Control]
-  * [Machine Learning]
+  * [Machine Learning & Robot Learning]
   * [Safety in HRI]
 
 
