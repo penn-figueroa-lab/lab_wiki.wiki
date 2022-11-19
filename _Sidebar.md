@@ -32,3 +32,11 @@
   * [gmr](https://github.com/AlexanderFabisch/gmr)
   * [phys-gmm](https://github.com/nbfigueroa/phys-gmm)
   * [ds-opt](https://github.com/nbfigueroa/ds-opt)
+
+  <summary>Resources</summary>
+
+  * [Robot Modeling & Control]
+  * [Machine Learning]
+  * [Safety in HRI]
+
+
