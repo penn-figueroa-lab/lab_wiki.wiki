@@ -6,6 +6,7 @@
   * [Kuka](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Kuka)
   * [OptiTrack](https://github.com/penn-figueroa-lab/lab_wiki/wiki/OptiTrack)
   * [RealSense D435 Camera](https://github.com/penn-figueroa-lab/lab_wiki/wiki/RealSense-D435-Camera)
+  * [RealSense D405 Camera](https://github.com/penn-figueroa-lab/lab_wiki/wiki/RealSense-D405-Camera)
   * [Robotiq Force Torque Sensors](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Robotiq-Force-Torque-Sensors)
   * [Robotiq Gripper](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Robotiq-Gripper)
 
