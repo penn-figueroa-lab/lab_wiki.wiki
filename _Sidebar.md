@@ -37,7 +37,7 @@
   <summary>Resources</summary>
 
   * [Robot Modeling & Control](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Robot-Modeling-&-Control)
-  * [Machine Learning & Robot Learning]
+  * [Machine Learning & Robot Learning](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Machine-Learning-&-Robot-Learning)
   * [Safety in Robotics & HRI]
 
 
