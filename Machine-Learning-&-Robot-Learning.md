@@ -1,6 +1,6 @@
 **Math and Optimization Theory Background for ML**
 
-* Algebra, Topology, Differential Calculus and Optimization Theory for CS and ML by Jean Gallier and Jocelyn Quaintance  (CIS PENN). 
+* Algebra, Topology, Differential Calculus and Optimization Theory for CS and ML by [Jean Gallier](https://www.cis.upenn.edu/~jean/home.html) and Jocelyn Quaintance. 
  [https://www.cis.upenn.edu/~jean/math-deep.pdf](https://www.cis.upenn.edu/~jean/math-deep.pdf)
 * Convex Optimization by Boyd and Vandenberghe [https://web.stanford.edu/~boyd/cvxbook/](https://web.stanford.edu/~boyd/cvxbook/)
 
