@@ -1,10 +1,10 @@
-Math and Optimization Theory Background for ML
+**Math and Optimization Theory Background for ML**
 
 * Algebra, Topology, Differential Calculus and Optimization Theory for CS and ML by Jean Gallier and Jocelyn Quaintance  (CIS PENN). 
  [https://www.cis.upenn.edu/~jean/math-deep.pdf](https://www.cis.upenn.edu/~jean/math-deep.pdf)
 * Convex Optimization by Boyd and Vandenberghe [https://web.stanford.edu/~boyd/cvxbook/](https://web.stanford.edu/~boyd/cvxbook/)
 
-Machine Learning
+**Machine Learning**
 * Pattern Recognition and Machine Learning by Bishop [Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf](https://www.microsoft.com/en-us/research/uploads/prod/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf)
 * Probabilistic Machine Learning: An Introduction by Murphy [https://probml.github.io/pml-book/book1.html](https://probml.github.io/pml-book/book1.html)
 * Gaussian Mixture Regression and Classification, PhD Thesis by Hsi Guang Sung [https://www.stat.rice.edu/~hgsung/thesis.pdf](https://www.stat.rice.edu/~hgsung/thesis.pdf)
@@ -20,6 +20,6 @@ Machine Learning
 * Deep Learning by Goodfellow, Bengio and Courville [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 
 
-Robot Learning
+**Robot Learning**
 * [Book 1]
 * [Book 2]
