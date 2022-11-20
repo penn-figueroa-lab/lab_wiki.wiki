@@ -20,13 +20,13 @@
   <summary>Tutorials</summary>
 
   * [Real Time Kernel Patch in Ubuntu](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Real-Time-Kernel-Patch-in-Ubuntu)
-  * [Git Introduction and Setup](https://github.com/epfl-lasa/wiki/wiki/Git-Introduction-and-Setup)
-  * [General Coding Tips](https://github.com/epfl-lasa/wiki/wiki/Code)
-  * [Git Best Practices](https://github.com/epfl-lasa/wiki/wiki/Git-Best-Practices)
-  * [C++ Style Guide and Tips](https://github.com/epfl-lasa/wiki/wiki/CPP-Style-Guide-and-Recommendations)
-  * [MATLAB Style Guide and Tips](https://github.com/epfl-lasa/wiki/wiki/MATLAB-Style-Guide)
-  * [Python Style Guide and Tips](https://github.com/epfl-lasa/wiki/wiki/Python)
-  * [Python based ROS Packages](http://www.artificialhumancompanions.com/structure-python-based-ros-package/)
+  * [Git Introduction and Setup - External](https://github.com/epfl-lasa/wiki/wiki/Git-Introduction-and-Setup)
+  * [General Coding Tips - External](https://github.com/epfl-lasa/wiki/wiki/Code)
+  * [Git Best Practices - External](https://github.com/epfl-lasa/wiki/wiki/Git-Best-Practices)
+  * [C++ Style Guide and Tips - External](https://github.com/epfl-lasa/wiki/wiki/CPP-Style-Guide-and-Recommendations)
+  * [MATLAB Style Guide and Tips - External](https://github.com/epfl-lasa/wiki/wiki/MATLAB-Style-Guide)
+  * [Python Style Guide and Tips - External](https://github.com/epfl-lasa/wiki/wiki/Python)
+  * [Python based ROS Packages - External](http://www.artificialhumancompanions.com/structure-python-based-ros-package/)
 
   <summary>Codes</summary>
 
