@@ -6,5 +6,3 @@
 | figueroa-lab4      | Optitrack | Window 11, ---, Need to change name| 
 | figueroa-lab5     | TBD (Realsense Cameras) | TBD | 
 | figueroa-lab6     | TBD (Hardcore GPU processing) | TBD | ### 
-
-**TODO**: Verify that table corresponds to real configuration.
