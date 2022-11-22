@@ -21,17 +21,17 @@ The first step is to install [libfranka](https://github.com/frankaemika/libfrank
  6. To run a program, lights must be ***BLUE***! Indicating “Ready” mode in desk app (this is activated with physical button). Franka Research 3 lights must be ***GREEN*** and Desk App in "Execution" mode. 
  7. Click "Activate FCI" in Desk App.
  8. Test that driver is working, run one of the libfranka C++ examples in ``~/code/libfranka/build/examples/``:
-     a. To perform a communication test (robot will move to an initial configuration):
+     * To perform a communication test (robot will move to an initial configuration):
 ``./communication_test 172.16.0.2``.   
-     b. To move the elbow while keeping a static end-effector pose: ``./generate_elbow_motion 172.16.0.2``.   
-     c. To move the end-effector in a circular motion with joint impedance controller: ``./joint_impedance_control 172.16.0.2``.   
+     * To move the elbow while keeping a static end-effector pose: ``./generate_elbow_motion 172.16.0.2``.   
+     * To move the end-effector in a circular motion with joint impedance controller: ``./joint_impedance_control 172.16.0.2``.   
 
 ### Step 2: franka_ros
 Next step, install [franka_ros](https://github.com/frankaemika/franka_ros) which is the ROS wrapper for libfranka. 
 * Recommended installation from source, follow instructions [here](https://frankaemika.github.io/docs/installation_linux.html)
 * Once you have finished compilation **follow the steps 1-7 above** and test the ROS interface running the examples below:
  8. Test that libfranka+franka_ros is working, run one of :
-    a. To perform a communication test (robot will move to an initial configuration):
-``./communication_test 172.16.0.2``. 
-    b. To move the elbow while keeping a static end-effector pose: ``./generate_elbow_motion 172.16.0.2``. 
-    c. To move the end-effector in a circular motion with joint impedance controller: ``./joint_impedance_control 172.16.0.2``. 
+    * To perform a communication test (robot will move to an initial configuration):
+``./communication_test 172.16.0.2``.   
+    * To move the elbow while keeping a static end-effector pose: ``./generate_elbow_motion 172.16.0.2``.   
+    * To move the end-effector in a circular motion with joint impedance controller: ``./joint_impedance_control 172.16.0.2``.   
