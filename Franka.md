@@ -26,7 +26,7 @@ The first step is to install [libfranka](https://github.com/frankaemika/libfrank
     b. To move the elbow while keeping a static end-effector pose: ``./generate_elbow_motion 172.16.0.2``. 
     c. To move the end-effector in a circular motion with joint impedance controller: ``./joint_impedance_control 172.16.0.2``. 
 
-### Step 2: franka_ros**
+### Step 2: franka_ros
 Next step, install [franka_ros](https://github.com/frankaemika/franka_ros) which is the ROS wrapper for libfranka. 
 * Recommended installation from source, follow instructions [here](https://frankaemika.github.io/docs/installation_linux.html)
 * Once you have finished compilation **follow the steps 1-7 above** and test the ROS interface running the examples below:
