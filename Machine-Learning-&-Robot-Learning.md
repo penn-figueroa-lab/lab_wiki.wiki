@@ -18,6 +18,7 @@
    * Workshop/Tutorial on GP-based modeling and control [https://sites.google.com/seas.upenn.edu/gp-workshop/home](https://sites.google.com/seas.upenn.edu/gp-workshop/home)
 * Reinforcement Learning by Sutton and Barto [http://incompleteideas.net/book/the-book.html](http://incompleteideas.net/book/the-book.html) 
 * Deep Learning by Goodfellow, Bengio and Courville [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
+* Tutorial on Bayesian Optimization by Peter I. Frazier [pdf link](https://arxiv.org/pdf/1807.02811.pdf%C2%A0)
 
 
 **Robot Learning**
