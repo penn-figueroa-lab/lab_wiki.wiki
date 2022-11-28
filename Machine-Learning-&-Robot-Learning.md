@@ -12,15 +12,14 @@
 * Mixture Density Networks by Bishop [NN+GMM](https://publications.aston.ac.uk/id/eprint/373/1/NCRG_94_004.pdf)
    * [Blog post](https://towardsdatascience.com/a-hitchhikers-guide-to-mixture-density-networks-76b435826cca) describing recent use of Mixture Density Networks for uncertainty estimation of NN outputs.
 * Learning with Kernels: Support Vector Machines, Regularization, Optimization, and Beyond by Scholkopf and Smola [https://mitpress.mit.edu/9780262536578/learning-with-kernels/](https://mitpress.mit.edu/9780262536578/learning-with-kernels/)
-* Gaussian Processes for Machine Learning by Rasmussen and Williams [https://gaussianprocess.org/gpml/](https://gaussianprocess.org/gpml/)
+* [Gaussian Processes for Machine Learning](https://gaussianprocess.org/gpml/) by Rasmussen and Williams
    * Other books and code: [https://gaussianprocess.org/](https://gaussianprocess.org/)
-   * Introduction to GPR by [Thomas Beckers](https://www.tbeckers.com/) [https://apps.tbeckers.com/gpr_tutorial/index.html](https://apps.tbeckers.com/gpr_tutorial/index.html)
-   * Workshop/Tutorial on GP-based modeling and control [https://sites.google.com/seas.upenn.edu/gp-workshop/home](https://sites.google.com/seas.upenn.edu/gp-workshop/home)
-* Reinforcement Learning by Sutton and Barto [http://incompleteideas.net/book/the-book.html](http://incompleteideas.net/book/the-book.html) 
-* Deep Learning by Goodfellow, Bengio and Courville [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
-* Tutorial on Bayesian Optimization by Peter I. Frazier [pdf link](https://arxiv.org/abs/1807.02811)
-  * [Slides](https://people.orie.cornell.edu/pfrazier/Presentations/2018.11.INFORMS.tutorial.pdf)
-  * [Video](https://youtu.be/c4KKvyWW_Xk)
+   * [Introduction to GPR](https://apps.tbeckers.com/gpr_tutorial/index.html) by [Thomas Beckers](https://www.tbeckers.com/) 
+   * IEEE CDC 2022 [Tutorial on GP-based modeling and control](https://sites.google.com/seas.upenn.edu/gp-workshop/home)
+* [Reinforcement Learning](http://incompleteideas.net/book/the-book.html) by Sutton and Barto 
+* [Deep Learning](https://www.deeplearningbook.org/) by Goodfellow, Bengio and Courville 
+* [Tutorial on Bayesian Optimization](https://arxiv.org/abs/1807.02811) by Peter I. Frazier
+  * [Slides](https://people.orie.cornell.edu/pfrazier/Presentations/2018.11.INFORMS.tutorial.pdf) and [Video](https://youtu.be/c4KKvyWW_Xk)
 
 
 **Robot Learning**
