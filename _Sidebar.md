@@ -9,7 +9,7 @@
   * [RealSense D405 Camera](https://github.com/penn-figueroa-lab/lab_wiki/wiki/RealSense-D405-Camera)
   * [Robotiq Force Torque Sensors](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Robotiq-Force-Torque-Sensors)
   * [Robotiq Gripper](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Robotiq-Gripper)
-  * [SAKE EZGripper]
+  * [SAKE EZGripper](https://github.com/penn-figueroa-lab/lab_wiki/wiki/SAKE-EZGripper)
   * [qb Softhand v2]
 
 
