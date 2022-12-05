@@ -5,3 +5,12 @@ Detailed instructions on installation and calibration found in this [google doc]
 General calibration steps:
 1. Aim and focus all cameras, instructions here: [https://docs.optitrack.com/hardware/aiming-and-focusing ](https://docs.optitrack.com/hardware/aiming-and-focusing )  WATCH VIDEO, important instructions start at 1:30min
 2. Once cameras are installed we can do the calibration with the wand and the set the ground plane frame, instructions here: [https://docs.optitrack.com/motive/calibration](https://docs.optitrack.com/motive/calibration)
+
+### Data Collection
+#### Option 1: Using ROS libraries
+There
+are two ways to read 6DOF frames/poses of rigid bodies from the Optitrack in ROS, they are both summarized here: https://tuw-cpsg.github.io/tutorials/optitrack-and-ros/
+I tested both options, the one that works best is the [VRPN](https://github.com/vrpn/vrpn/wiki) route. The only hassle is installing extra packages (like http://wiki.ros.org/vrpn_client_ros), but it’s not too painful and once that is done, it is VERY straightforward to use.
+
+#### Option 2: Using Optitrack stand-alone C++ library
+https://v22.wiki.optitrack.com/index.php?title=Motive_API
