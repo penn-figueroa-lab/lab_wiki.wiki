@@ -1,7 +1,8 @@
 Code to use:
-[https://github.com/epfl-lasa/iiwa_ros](https://github.com/epfl-lasa/iiwa_ros)
+[https://github.com/penn-figueroa-lab/iiwa_ros](https://github.com/penn-figueroa-lab/iiwa_ros)
 
+Private KUKA-FRI: [https://github.com/penn-figueroa-lab/kuka_fri](https://github.com/penn-figueroa-lab/kuka_fri)
 
 Update with any crucial instruction and changes...
 
-Currently we need to obtain the KUKA Sunrise Workbench software, but the simulation environment in Gazebo should work out-of-the-box.
+TODO: Install KUKA Sunrise Workbench software and upload new control application to control box.
