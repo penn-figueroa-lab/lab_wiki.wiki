@@ -12,5 +12,10 @@ There
 are two ways to read 6DOF frames/poses of rigid bodies from the Optitrack in ROS, they are both summarized here: https://tuw-cpsg.github.io/tutorials/optitrack-and-ros/
 I tested both options, the one that works best is the [VRPN](https://github.com/vrpn/vrpn/wiki) route. The only hassle is installing extra packages (like http://wiki.ros.org/vrpn_client_ros), but it’s not too painful and once that is done, it is VERY straightforward to use.
 
-#### Option 2: Using Optitrack stand-alone C++ library
-https://v22.wiki.optitrack.com/index.php?title=Motive_API
+#### Option 2: Using stand-alone NatNet 4.0 SDK
+Optitrack website NatNet 4.0 SDK:
+[https://docs.optitrack.com/developer-tools/natnet-sdk/natnet-4.0](https://docs.optitrack.com/developer-tools/natnet-sdk/natnet-4.0)
+
+Example Python interface with NatNet 3.0
+https://github.com/mje-nz/python_natnet
+
