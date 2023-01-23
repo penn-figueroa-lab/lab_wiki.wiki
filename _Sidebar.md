@@ -1,5 +1,5 @@
 ## Navigation Bar
-  <summary>Hardwares</summary>
+  <summary>Hardware</summary>
 
   * [Computers in the Lab](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Computers-in-the-Lab)
   * [Franka](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Franka)
@@ -14,7 +14,7 @@
 
 
 
-  <summary>Softwares</summary>
+  <summary>Software</summary>
 
   * [Softwares 1]
   * [Softwares 2]
@@ -31,7 +31,7 @@
   * [Python Style Guide and Tips - External](https://github.com/epfl-lasa/wiki/wiki/Python)
   * [Python based ROS Packages - External](http://www.artificialhumancompanions.com/structure-python-based-ros-package/)
 
-  <summary>Codes</summary>
+  <summary>Code</summary>
 
   * [gmr](https://github.com/AlexanderFabisch/gmr)
   * [phys-gmm](https://github.com/nbfigueroa/phys-gmm)
@@ -44,4 +44,7 @@
   * [Safety in Robotics & HRI](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Safety-in-Robotics-&-HRI)
   * [DS for Learning & Control]()
 
+  <summary>Projects</summary>
+
+  * [Intent- and Capability-Aware HRI](https://github.com/penn-figueroa-lab/intent-capability-hri)
 
