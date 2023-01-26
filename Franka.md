@@ -3,35 +3,47 @@ If you are using one of the lab PCs the realtime kernel is already installed, ma
 
   * RT Kernel patch for Ubuntu 20 is already installed in ``figueroa-lab1`` and ``figueroa-lab2`` PCs. To check if you are in the RT Kernel patch type ``uname -r`` and you should see the version similar too ``5.13.1-rt1``
   * Make sure the CPU frequency is set to "performance" you can check this with ``cpufreq-info`` or graphically using ``indicator-cpufreq``. Both commands can be install by ``sudo apt install ***``.
---- 
 
-## Control Library Installation and Testing
+## Software Installation
+
+If you are using ``figueroa-lab1`` or ``figueroa-lab2`` PCs, you can skip this section and go directly to [How To Use Franka](#using-franka).
 
 ### Step 1: libfranka 
-The first step is to install [libfranka](https://github.com/frankaemika/libfranka) C++ library. 
+Install [libfranka](https://github.com/frankaemika/libfranka) C++ library. 
 * Recommended installation/compilation from source, follow instructions [here](https://frankaemika.github.io/docs/installation_linux.html). 
 * Install this library OUTSIDE of your ``catkin_workspace``.
-* Once you have finished compilation **follow the steps below** to check the hardware and library are setup correctly:
 
- 1. Make sure PC is booted in Ubuntu 20 RT kernel [5.13.1-rt10]
- 2. Make sure CPU Operation Mode is set to “Performance” (See PC Setup)
- 3. Make sure Ethernet IP is set to 172.16.0.1
- 4. Login to Desk Web Application 172.16.0.2 with Google Chrome
- 5. Lock and Unlock Joints
- 6. To run a program, lights must be ***BLUE***! Indicating “Ready” mode in desk app (this is activated with physical button). Franka Research 3 lights must be ***GREEN*** and Desk App in "Execution" mode. 
- 7. Click "Activate FCI" in Desk App.
- 8. Test that driver is working, run one of the libfranka C++ examples in ``~/code/libfranka/build/examples/``:
+### Step 2: franka_ros
+Install [franka_ros](https://github.com/frankaemika/franka_ros) which is the ROS wrapper for libfranka. 
+* Recommended installation from source, follow instructions [here](https://frankaemika.github.io/docs/installation_linux.html)
+  
+
+## Using Franka
+1. Make sure PC is booted in Ubuntu 20 RT kernel [5.13.1-rt10] (See [PC Setup](#pc-setup))
+2. Make sure CPU Operation Mode is set to “Performance” (See [PC Setup](#pc-setup))
+3. Turn on Franka's controller box, and wait until the ***BLUE*** light on the robot
+4. Make sure a 1000MB/S ethernet cable connects the PC and the Franka (On Ubuntu, Settings-Network-<Ethernet Name>). Make sure this Ethernet port IP is set to 172.16.0.1 (click on the settings icon right next to it and check IPv4)
+5. Login to Desk Web Application 172.16.0.2 with Google Chrome, Look at the right side-panel for the upcoming steps
+6. Unlock the joints, listen carefully to the "click" sound from the robot
+7. Click "Activate FCI" in Desk App.
+8. Depends on your Franka model:
+- ``Franka Emika Research``: wait for the ***BLUE*** light and “Ready” mode in Desk App (this is activated with a physical button)
+- ``Franka Research 3``: wait for the ***GREEN*** light and "Execution" mode in Desk App
+9. Test that ``libfranka`` is working; run one of the libfranka C++ examples in ``cd /home/figueroa/libfranka/build/examples/``. If you encounter any problem, please check the libfranka installation again:
      * To perform a communication test (robot will move to an initial configuration):
 ``./communication_test 172.16.0.2``.   
      * To move the elbow while keeping a static end-effector pose: ``./generate_elbow_motion 172.16.0.2``.   
-     * To move the end-effector in a circular motion with joint impedance controller: ``./joint_impedance_control 172.16.0.2``.   
+     * To move the end-effector in a circular motion with joint impedance controller: ``./joint_impedance_control 172.16.0.2``.  
+10. Run your ROS code, for example:
+   ```
+   cd <your-catkin-workspace>
+   catkin_make -DCMAKE_BUILD_TYPE=Release -DFranka_DIR:PATH=/home/figueroa/libfranka/build
+   source devel/setup.bash
+   roslaunch franka_example_controllers cartesian_impedance_example_controller.launch robot_ip:=172.16.0.2
+   ```
 
-### Step 2: franka_ros
-Next step, install [franka_ros](https://github.com/frankaemika/franka_ros) which is the ROS wrapper for libfranka. 
-* Recommended installation from source, follow instructions [here](https://frankaemika.github.io/docs/installation_linux.html)
-* Once you have finished compilation **follow the steps 1-7 above** and test the ROS interface running the examples below:
- 8. Test that libfranka+franka_ros is working, run one of :
-    * To perform a communication test (robot will move to an initial configuration):
-``./communication_test 172.16.0.2``.   
-    * To move the elbow while keeping a static end-effector pose: ``./generate_elbow_motion 172.16.0.2``.   
-    * To move the end-effector in a circular motion with joint impedance controller: ``./joint_impedance_control 172.16.0.2``.   
+## Finishing
+1. Deactivate FCI
+2. Lock the joints
+3. Click ``Shut down`` in the Desk App
+4. Wait until the shut-down process finishes, and turn off the controller box.
