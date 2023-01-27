@@ -16,6 +16,8 @@ We have tested all options, and everything works well EXCEPT mocap_optitrack. Fo
 
 One good practice for setting these things is to use manual IP addresses for both Windows and Linux computers so that they do not change every time. You can easily do that in the WiFi/Ethernet settings. And the way to check the IP addresses is to use command "ipconfig" in Windows's terminal and check IPv4 of the "Ethernet" or "Wi-Fi" part that is not Optitrack's Ethernet, or to use command "ifconfig" in Linux's terminal and check IPv4 of the "eth0"/"enp4s0" or "wl01" part.
 
+For ROS2, check [MOCAP4ROS2](https://github.com/MOCAP4ROS2-Project)
+
 #### Option 2: Using stand-alone NatNet 4.0 SDK (for Windows)
 This is the method for collecting data on the Windows computer that Optitrack cameras are connected to. The NatNet SDK is the recommended way to use it for data porting. However, Python is not fully supported, whereas C++ and Matlab are. If you want to use Python, we recommend that you download the NatNet SDK example files, which have Python examples in them, and modify them. It is possible to modify it by using global variables.
 
