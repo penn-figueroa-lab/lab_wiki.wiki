@@ -1,5 +1,5 @@
 ## Installation
-Follow installation instructions on the github page: [https://github.com/ros-pybullet/ros_pybullet_interface](https://github.com/ros-pybullet/ros_pybullet_interface). However, it is not recommended to follow the installation guides in [documentation](https://ros-pybullet.github.io/ros_pybullet_interface/installation.html) since it causes the conflict with the previous method.
+Follow installation instructions on the github page: [https://github.com/ros-pybullet/ros_pybullet_interface](https://github.com/ros-pybullet/ros_pybullet_interface). However, it is not recommended to follow the installation guides in the [documentation](https://ros-pybullet.github.io/ros_pybullet_interface/installation.html) since it causes the conflict with the previous method.
 
 ## Current known errors
 Since this project is pretty new and still being developed, there are the following issues that you can run into while using it:
