@@ -18,8 +18,8 @@ One good practice for setting these things is to use manual IP addresses for bot
 
 For ROS2, check [MOCAP4ROS2](https://github.com/MOCAP4ROS2-Project)
 
-#### Option 2: Using stand-alone NatNet 4.0 SDK (for Windows)
-This is the method for collecting data on the Windows computer that Optitrack cameras are connected to. The NatNet SDK is the recommended way to use it for data porting. However, Python is not fully supported, whereas C++ and Matlab are. If you want to use Python, we recommend that you download the NatNet SDK example files, which have Python examples in them, and modify them. It is possible to modify it by using global variables.
+#### Option 2: Using stand-alone NatNet 4.0 SDK (for Windows and Matlab)
+This is the method for collecting data on the Windows computer that Optitrack cameras are connected to, or Matlab on a Linux computer. The NatNet SDK is the recommended way to use it for data porting. However, Python is not fully supported, whereas C++ and Matlab are. If you want to use Python, we recommend that you download the NatNet SDK example files, which have Python examples in them, and modify them. It is possible to modify it by using global variables.
 
 Optitrack website NatNet 4.0 SDK:
 [https://docs.optitrack.com/developer-tools/natnet-sdk/natnet-4.0](https://docs.optitrack.com/developer-tools/natnet-sdk/natnet-4.0)
