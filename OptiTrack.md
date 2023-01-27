@@ -27,3 +27,4 @@ Optitrack website NatNet 4.0 SDK:
 Example Python interface with NatNet 3.0
 https://github.com/mje-nz/python_natnet
 
+For offline data collection, use Optitrack Motive's native recording option. It supports recording, replay, and export functions. You can export the data into many different formats, including CSV.
