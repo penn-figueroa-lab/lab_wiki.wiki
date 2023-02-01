@@ -8,13 +8,34 @@ General calibration steps:
 
 ### Data Collection
 #### Option 1: Using ROS libraries (for Linux)
-One way to get tracking data from a Linux computer is to have a local connection with the Windows computer that has Optitrack installed and use ROS as a client. To do so, you first have to connect them with Ethernet wires. However, you should not connect the wire to the same port as Optitrack's cameras since it will create errors later on. If you do not have enough Ethernet ports, use WiFi instead. However, both computers have to be connected to the same WiFi router.
+1. Connect a Linux computer with the Windows computer that has Optitrack installed. There are two ways for this.
 
-There are three ways to read 6DOF frames/poses of rigid bodies from the Optitrack in ROS: [mocap_optitrack](http://wiki.ros.org/mocap_optitrack), [vrpn_client_ros](http://wiki.ros.org/vrpn_client_ros), and [natnet_ros_cpp](https://github.com/L2S-lab/natnet_ros_cpp). The first two are summarized here: https://tuw-cpsg.github.io/tutorials/optitrack-and-ros/, and the other one is summarized here: https://github.com/L2S-lab/natnet_ros_cpp
+   a. Ethernet cables (do not connect with the same port as Optitrack's cameras)
 
-We have tested all options, and everything works well EXCEPT mocap_optitrack. For the general cases, [VRPN](https://github.com/vrpn/vrpn/wiki) route works well and only have to install few extra packages (like http://wiki.ros.org/vrpn_client_ros). However, it has to specify every rigid body's name in its configuration file in a certain way, which can be bothersome if you have multiple objects. If so, we recommend you to use [natnet_ros_cpp](https://github.com/L2S-lab/natnet_ros_cpp). It is only supported for ROS Noetic and below, but you only need to clone the repository in the source folder and compile it. When you launch the program, it automatically detects all rigid bodies. And it also supports point tracking for trackers that are not in rigid bodies. However, for point tracking, you have to name every point in the inital.yaml file like the VRPN method.
+   b. WiFi with the same router
 
-One good practice for setting these things is to use manual IP addresses for both Windows and Linux computers so that they do not change every time. And also turn off all firewalls. You can easily do that in the WiFi/Ethernet settings. And the way to check the IP addresses is to use command "ipconfig" in Windows's terminal and check IPv4 of the "Ethernet" or "Wi-Fi" part that is not Optitrack's Ethernet, and to use command "ifconfig" in Linux's terminal and check IPv4 of the "eth0"/"enp4s0" or "wl01" part.
+2. Turn off all firewalls and manually set IP addresses for both Windows and Linux computers.
+
+   a. ```ifconfig``` in Linux's terminal and check IPv4 of the ```eth0```/```enp4s0``` or ```wl01``` part
+
+   b. ```ipconfig``` in Windows's terminal and check IPv4 of the ```Ethernet``` or ```Wi-Fi``` part
+
+3. Install one of the following three libraries.
+
+   a. [natnet_ros_cpp](https://github.com/L2S-lab/natnet_ros_cpp) (strongly recommended, only works for ROS Noetic and below)
+
+   b. [vrpn_client_ros](http://wiki.ros.org/vrpn_client_ros) (recommended for general usage, works for all ROS)
+
+   c. [mocap_optitrack](http://wiki.ros.org/mocap_optitrack) (not recommended)
+
+4. Setup the configuration files.
+   a. For VRPN method, setup the rigid body names in ```initial.yaml``` file
+   
+   b. For Natnet method, setup the points' names in ```initiate.yaml``` file
+
+
+For additional guides check the following links: https://tuw-cpsg.github.io/tutorials/optitrack-and-ros/ and https://github.com/L2S-lab/natnet_ros_cpp
+
 
 For ROS2, check [MOCAP4ROS2](https://github.com/MOCAP4ROS2-Project)
 
