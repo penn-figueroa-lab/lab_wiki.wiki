@@ -29,6 +29,7 @@ General calibration steps:
    c. [mocap_optitrack](http://wiki.ros.org/mocap_optitrack) (not recommended)
 
 4. Setup the configuration files.
+
    a. For VRPN method, setup the rigid body names in ```initial.yaml``` file
    
    b. For Natnet method, setup the points' names in ```initiate.yaml``` file
