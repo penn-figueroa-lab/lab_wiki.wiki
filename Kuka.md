@@ -7,6 +7,7 @@ Update with any crucial instruction and changes...
 
 TODO: Install KUKA Sunrise Workbench software and upload new control application to control box.
 
+For setting up IP address, refer to the diagram in [this issue](https://github.com/epfl-lasa/iiwa_ros/issues/17)
 
 ## Basic Usage:
 Make sure the KUKA-FRI is installed properly on the SmartPad.
