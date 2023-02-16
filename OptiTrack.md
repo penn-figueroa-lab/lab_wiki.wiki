@@ -50,3 +50,9 @@ Example Python interface with NatNet 3.0
 https://github.com/mje-nz/python_natnet
 
 For offline data collection, use Optitrack Motive's native recording option. It supports recording, replay, and export functions. You can export the data into many different formats, including CSV.
+
+
+### Natnet Instructions (Recommended)
+IP Addresses:
+- Client (Linux): 169.254.206.219
+- Server (Windows): 169.254.216.209
