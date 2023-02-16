@@ -53,6 +53,14 @@ For offline data collection, use Optitrack Motive's native recording option. It 
 
 
 ### Natnet Instructions (Recommended)
-IP Addresses:
+Set IP Addresses:
 - Client (Linux): 169.254.206.219
 - Server (Windows): 169.254.216.209
+
+On Windows:
+- Launch Motiv
+- Select rigid bodies (give them names!)
+- Check the bottom right corner to see if the streaming is on
+- Check Edit->Settings->Streaming->Local Interface has the Windows IP address (169.254.216.209)
+- Launch ```roslaunch natnet_ros_cpp natnet_ros.launch```
+- Confirm with rviz
