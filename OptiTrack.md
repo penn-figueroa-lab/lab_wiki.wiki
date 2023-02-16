@@ -62,5 +62,7 @@ On Windows:
 - Select rigid bodies (give them names!)
 - Check the bottom right corner to see if the streaming is on
 - Check Edit->Settings->Streaming->Local Interface has the Windows IP address (169.254.216.209)
+
+On Linux:
 - Launch ```roslaunch natnet_ros_cpp natnet_ros.launch```
 - Confirm with rviz
