@@ -16,9 +16,9 @@ General calibration steps:
 
 2. Turn off all firewalls and manually set IP addresses for both Windows and Linux computers.
 
-   a. ```ifconfig``` in Linux's terminal and check IPv4 of the ```eth0```/```enp4s0``` or ```wl01``` part
+   a. ```ifconfig``` in Linux's terminal and check IPv4 of the ```eth0```/```enp4s0``` or ```wl01``` part (ex. 169.254.206.219)
 
-   b. ```ipconfig``` in Windows's terminal and check IPv4 of the ```Ethernet``` or ```Wi-Fi``` part
+   b. ```ipconfig``` in Windows's terminal and check IPv4 of the ```Ethernet``` or ```Wi-Fi``` part (ex. 169.254.216.209)
 
 3. Install one of the following three libraries.
 
