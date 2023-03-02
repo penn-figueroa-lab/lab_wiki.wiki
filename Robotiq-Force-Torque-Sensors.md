@@ -2,4 +2,4 @@ See this github repo that includes driver: [robotiq_ft300_sensor](https://github
 
 **TODO**: Update instructions here, test sensor and update driver if needed
 
-When you test the driver, use ```sudo ./driverSensor```.
+(Make sure to do reboot after adding usergroup)
