@@ -13,10 +13,15 @@ For setting up IP address, refer to the diagram in [this issue](https://github.c
 Make sure the KUKA-FRI is installed properly on the SmartPad.
 1. Turn on the controller box (with the green switch)
 2. Activate ``AUT`` mode (turn the key right, select AUT, turn the key left)
-3. In the Application tab, select FRIOverlay
+3. In the Application tab, select ```FRIOverlay```
 4. ```catkin build```
 5. ```source devel/setup.bash```
 6. Within ten seconds, perform the next two steps  
   a. ```roslaunch iiwa_driver iiwa_bringup.launch```  
   b. Press the ``Play`` button on the SmartPad
 7. Select the control mode (Hold the robot first if you are planning to use the torque mode, it will drop)
+
+## Safety Notice:
+It happens often to iiwa14. If you see a yellow light on the safety tab, and it says "axis position not referencing, etc.", do the following step to calibrate:
+1. Activate ``AUT`` mode (turn the key right, select AUT, turn the key left)
+2. In the Application tab, select ```PositionAndGMSReferencing```
