@@ -27,3 +27,8 @@ It happens often to iiwa 14. If you see a yellow light on the safety tab, and it
 2. In the Application tab, select ```PositionAndGMSReferencing```
 3. Press the ```Play``` button on the SmartPad
 4. Let the robot runs by itself for a while until it reaches the straight up home position
+
+If the robot reaches the joint limits or safety limits, do the following steps to recover:
+1. Activate ``KRF`` mode (turn the key right, select KRF, turn the key left)
+2. Hold the enabling switch and manually control the joint back to normal position
+3. Activate back to the original mode
