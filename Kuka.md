@@ -22,12 +22,14 @@ Make sure the KUKA-FRI is installed properly on the SmartPad.
 7. Select the control mode (Hold the robot first if you are planning to use the torque mode, it will drop)
 
 ## Safety Notice:
+#### Position Referencing
 It happens often to iiwa 14. If you see a yellow light on the safety tab, and it says "axis position not referencing", etc., do the following steps to calibrate:
 1. Activate ``AUT`` mode (turn the key right, select AUT, turn the key left)
 2. In the Application tab, select ```PositionAndGMSReferencing```
 3. Press the ```Play``` button on the SmartPad
 4. Let the robot runs by itself for a while until it reaches the straight up home position
 
+#### Recovery from Joint/Safety Limits
 If the robot reaches the joint limits or safety limits, do the following steps to recover:
 1. Activate ``KRF`` mode (turn the key right, select KRF, turn the key left)
 2. Hold the enabling switch and manually control the joint back to normal position
