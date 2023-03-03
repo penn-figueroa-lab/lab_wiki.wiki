@@ -25,3 +25,5 @@ Make sure the KUKA-FRI is installed properly on the SmartPad.
 It happens often to iiwa 14. If you see a yellow light on the safety tab, and it says "axis position not referencing", etc., do the following steps to calibrate:
 1. Activate ``AUT`` mode (turn the key right, select AUT, turn the key left)
 2. In the Application tab, select ```PositionAndGMSReferencing```
+3. Press the ```Play``` button on the SmartPad
+4. Let the robot runs by itself for a while until it reaches the straight up home position
