@@ -22,6 +22,6 @@ Make sure the KUKA-FRI is installed properly on the SmartPad.
 7. Select the control mode (Hold the robot first if you are planning to use the torque mode, it will drop)
 
 ## Safety Notice:
-It happens often to iiwa14. If you see a yellow light on the safety tab, and it says "axis position not referencing, etc.", do the following step to calibrate:
+It happens often to iiwa 14. If you see a yellow light on the safety tab, and it says "axis position not referencing", etc., do the following steps to calibrate:
 1. Activate ``AUT`` mode (turn the key right, select AUT, turn the key left)
 2. In the Application tab, select ```PositionAndGMSReferencing```
