@@ -5,3 +5,8 @@ See this github repo that includes driver: [robotiq_ft300_sensor](https://github
 (Make sure to do reboot after adding usergroup, not just logout login)
 
 A noetic-level package: [Repo](https://github.com/jr-robotics/robotiq)
+
+Calibrate the force sensor:
+```
+rosservice call /robotiq_force_torque_sensor_acc "command_id: 8
+```
