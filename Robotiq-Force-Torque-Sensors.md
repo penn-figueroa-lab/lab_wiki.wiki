@@ -8,5 +8,5 @@ A noetic-level package: [Repo](https://github.com/jr-robotics/robotiq)
 
 Calibrate the force sensor:
 ```
-rosservice call /robotiq_force_torque_sensor_acc "command_id: 8
+rosservice call /robotiq_force_torque_sensor_acc "command_id: 8"
 ```
