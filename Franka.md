@@ -47,3 +47,20 @@ Install [franka_ros](https://github.com/frankaemika/franka_ros) which is the ROS
 2. Lock the joints
 3. Click ``Shut down`` in the Desk App
 4. Wait until the shut-down process finishes, and turn off the controller box.
+
+
+## Safety
+
+In case you get to joint limits or other incidents that need to move the arm back to its usual position manually, here is how to do free guiding.
+
+``Franka Emika Research``: 
+- Press down the black/dark e-stop button
+- On the gripper, find the two buttons located on the opposite sides (front and back) closed to the left side of the gripper
+- At the same time, fully press the front button and half press the back button
+- Move the robot freely
+
+``Franka Research 3``:
+- On the web portal, at the bottom of the right panel, select ```Programming``` mode, the light will turn white
+- On the gripper, find the two buttons located on the opposite sides (front and back) closed to the left side of the gripper
+- At the same time, fully press the front button and half press the back button
+- Move the robot freely
