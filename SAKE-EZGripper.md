@@ -7,6 +7,8 @@ SAKE EZ Gripper: [https://sakerobotics.com/](https://sakerobotics.com/)
 
 Drivers: [https://github.com/SAKErobotics/SAKErobotics](https://github.com/SAKErobotics/SAKErobotics)
 
+If there is a problem with the permission of USB port, check shamo1's answer [here](https://github.com/esp8266/source-code-examples/issues/26).
+
 ## Modification for smooth position control
 1. Add following lines to "Gripper" class in "libezgripper/ezgripper_base.py"
 ```python
