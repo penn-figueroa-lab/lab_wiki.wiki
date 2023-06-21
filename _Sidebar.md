@@ -10,7 +10,7 @@
   * [Robotiq Force Torque Sensors](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Robotiq-Force-Torque-Sensors)
   * [Robotiq Gripper](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Robotiq-Gripper)
   * [SAKE EZGripper](https://github.com/penn-figueroa-lab/lab_wiki/wiki/SAKE-EZGripper)
-  * [qb Softhand v2]
+  * [qb Softhand v2](https://github.com/penn-figueroa-lab/lab_wiki/wiki/qb-SoftHand2-Research)
 
 
 
