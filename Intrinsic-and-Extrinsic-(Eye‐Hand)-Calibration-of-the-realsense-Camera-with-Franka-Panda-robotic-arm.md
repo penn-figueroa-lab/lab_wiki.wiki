@@ -2,6 +2,8 @@
 
 ## Getting the ground work ready
 
+[NOTE]: This has been run and tested for ROS-1 noetic on Ubuntu 20.04 and realsense d435 (however can work with any other D series camera of realsense) mounted on Franka Emika 3.0 or higher
+
 The repository to be used for this purpose is going to be 
 [Repository](https://github.com/hongtaowu67/calibration_toolbox)
 
