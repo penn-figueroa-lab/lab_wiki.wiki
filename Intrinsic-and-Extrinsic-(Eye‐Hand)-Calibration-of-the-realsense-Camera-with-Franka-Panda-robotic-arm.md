@@ -1,6 +1,6 @@
-#Camera Calibration
+###Camera Calibration
 
-# Getting the ground work ready
+##Getting the ground work ready
 
 The repository to be used for this purpose is going to be 
 [Repository](https://github.com/hongtaowu67/calibration_toolbox)
