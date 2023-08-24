@@ -74,9 +74,9 @@ The Franka will go through all the poses and realsense will capture an image and
 ### Chessboard detection 
 It will be used to detect the pose of the chessboard in the camera frame
 In the ``` src/calibration_toolbox/chessboard_detection.py ``` specify the 
-  - ```chessboard_pattern```
-  - ```camera_info.yaml ```: put the path to the camera_info file, if it is different from the right now in the camera_info topic.
-  - ```data_directory``` : where you want to save the newly generated pose file. 
+   - ```chessboard_pattern```
+   - ```camera_info.yaml ```: put the path to the camera_info file, if it is different from the right now in the camera_info topic.
+   - ```data_directory``` : where you want to save the newly generated pose file. 
 - Run the following 
 ```
 python chessboard_detector.py
