@@ -65,7 +65,10 @@ rosrun panda_moveit_ctrl panda_moveit_ctrl_server_node.py
 ``` 
 rosrun calibration_toolbox calib_collector_server_node.py
 ```
-
+- Now run the following in a separate terminal to start the process of data collection 
+```
+rosservice call /collect_data <data_directory>
+```
 
 
  
