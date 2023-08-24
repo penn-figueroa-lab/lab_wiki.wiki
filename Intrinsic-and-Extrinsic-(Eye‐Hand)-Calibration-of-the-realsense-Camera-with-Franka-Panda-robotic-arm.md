@@ -42,7 +42,7 @@ Few points to note regarding this
 - You can achieve all of the above orientations of the robot through the move_it interactive gui, or by doing so manually and please run the demo point cloud mentioned above to ensure that whole checkerboard is in camera frame everytime. 
 - Finally collect the joint angles for all these positions. move_it has a rostopic -- ```joint_state``` through which you can directly get that - take the first seven joint angle values as the last two are about the gripper finger and place that in a separate file - put only the raw data. 
 
-## Collecting the data
+### Collecting the data
 - close the demo point cloud, and run the following 
 ```roslaunch realsense2_camera rs_camera.launch```
 - for the package calibration_toolbox in ```scripts\calib_collector_server_node``` specify the 
@@ -52,6 +52,14 @@ Few points to note regarding this
 - In the ```src\calibration_toolbox\calib_collector.py ``` specify the base and effector link. For the ones in the lab, they are 
   - ```base_frame_name = "panda_link0"```
   - ```ee_frame_name = "panda_hand"```
+- Now, launch the panda robot with the following command (after activating the FCI on the Desk)
+```roslaunch panda_moveit_config franka_control.launch robot_ip:=172.16.0.2 load_gripper:=true```
+It should launch the move_it interactive motion planning gui
+- Next run the following to initialize the panda robot service
+```rosrun panda_moveit_ctrl panda_moveit_ctrl_server_node.py``` 
+- Now run the following - it will bring the robot to a home position to initiate the process of collecting data 
+``` rosrun calibration_toolbox calib_collector_server_node.py```
+
 
 
  
