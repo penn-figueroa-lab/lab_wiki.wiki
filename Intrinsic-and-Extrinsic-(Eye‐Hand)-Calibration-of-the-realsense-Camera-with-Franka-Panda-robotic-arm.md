@@ -45,10 +45,13 @@ Few points to note regarding this
 ## Collecting the data
 - close the demo point cloud, and run the following 
 ```roslaunch realsense2_camera rs_camera.launch```
-- for the package calibration_toolbox in ```scripts/calib_collector_server_node``` specify the 
+- for the package calibration_toolbox in ```scripts\calib_collector_server_node``` specify the 
   - ```target```: chessboard
   - ```calib_points_file```:set the file location where you added all the points 
   - ```image_topic```: the rgb image topic of the camera
+- In the ```src\calibration_toolbox\calib_collector.py ``` specify the base and effector link. For the ones in the lab, they are 
+  - ```base_frame_name = "panda_link0"```
+  - ```ee_frame_name = "panda_hand"```
 
 
  
