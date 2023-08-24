@@ -1,4 +1,4 @@
-### Camera Calibration
+# Camera Calibration
 
 ## Getting the ground work ready
 
