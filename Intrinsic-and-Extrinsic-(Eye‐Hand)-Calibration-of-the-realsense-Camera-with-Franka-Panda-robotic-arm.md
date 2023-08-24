@@ -38,8 +38,8 @@ Few points to note regarding this
 - Now the camera mounted on the arm has to take the image of the target (checkerboard) from different poses (I tried with 24 poses). The way of collecting these poses, is very similar to the intrinsic calibration that we have done. 
 ### Collecting the data 
 - Take the data from three different level of distance between camera and the rigid frame, now the rigid frame is fixed, so the camera (and thereby the end effector) has to be at three different levels of distance from the board - one is very near (roughly 9-12 inches), the other being medium distance (~18-24 inches) the last being farthest (~30-33inches). 
-- At each particular level try to bring about skew in the camera frame about both X and Y axis(just as done in intrinsic with tilting left, right, top and bottom) and generate 9 such image at each level. You will be able to generate 9 for the farthest distance, 9 for medium but for near one, you can get only 6 as it would be in self collision. 
-- You can achieve all of the above orientations of the robot through the move_it interactive gui, or by doing so manually and please run the demo point cloud mentioned above to check that whole checkerboard is in camera frame everytime. 
+- At each particular level try to bring about skew in the camera frame about both X and Y axis(just as done in intrinsic with tilting left, right, top and bottom) and generate 9 such image at each level. You will be able to generate 9 for the farthest distance, 9 for medium but for near one, you can get only 6 as it would be in self collision for the last 3. 
+- You can achieve all of the above orientations of the robot through the move_it interactive gui, or by doing so manually and please run the demo point cloud mentioned above to ensure that whole checkerboard is in camera frame everytime. 
 - Finally collect the joint angles for all these positions. 
  
 
