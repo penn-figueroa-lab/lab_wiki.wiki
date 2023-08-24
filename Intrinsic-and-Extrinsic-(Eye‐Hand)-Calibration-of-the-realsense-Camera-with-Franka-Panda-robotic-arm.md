@@ -52,13 +52,19 @@ Few points to note regarding this
 - In the ```src\calibration_toolbox\calib_collector.py ``` specify the base and effector link. For the ones in the lab, they are 
   - ```base_frame_name = "panda_link0"```
   - ```ee_frame_name = "panda_hand"```
-- Now, launch the panda robot with the following command (after activating the FCI on the Desk)
-```roslaunch panda_moveit_config franka_control.launch robot_ip:=172.16.0.2 load_gripper:=true```
-It should launch the move_it interactive motion planning gui
+- Now, launch the panda robot with the following command (after activating the FCI on the Desk). It should launch the move_it interactive motion planning gui
+```
+roslaunch panda_moveit_config franka_control.launch robot_ip:=172.16.0.2 load_gripper:=true
+```
+
 - Next run the following to initialize the panda robot service
-```rosrun panda_moveit_ctrl panda_moveit_ctrl_server_node.py``` 
+```
+rosrun panda_moveit_ctrl panda_moveit_ctrl_server_node.py
+``` 
 - Now run the following - it will bring the robot to a home position to initiate the process of collecting data 
-``` rosrun calibration_toolbox calib_collector_server_node.py```
+``` 
+rosrun calibration_toolbox calib_collector_server_node.py
+```
 
 
 
