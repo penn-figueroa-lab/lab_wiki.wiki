@@ -41,13 +41,15 @@ Few points to note regarding this
 - At each particular level try to bring about skew in the camera frame about both X and Y axis(just as done in intrinsic with tilting left, right, top and bottom) and generate 9 such image at each level. You will be able to generate 9 for the farthest distance, 9 for medium but for near one, you can get only 6 as it would be in self collision for the last 3. 
 - You can achieve all of the above orientations of the robot through the move_it interactive gui, or by doing so manually and please run the demo point cloud mentioned above to ensure that whole checkerboard is in camera frame everytime. 
 - Finally collect the joint angles for all these positions. move_it has a rostopic -- ```joint_state``` through which you can directly get that - take the first seven joint angle values as the last two are about the gripper finger and place that in a separate file. 
+
+
  
 
 
 ## To Do 
 - Intrinsic depth calibration 
 - Intrinsic calibration check/verification
-- Add 
+- Add how it can be generalized to different robotic platforms
 
 
 
