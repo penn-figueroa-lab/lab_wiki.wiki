@@ -46,7 +46,7 @@ Few points to note regarding this
 
 ## To Do 
 - Intrinsic depth calibration 
-- Intrinsic calibration check/verfication
+- Intrinsic calibration check/verification
 - Add 
 
 
