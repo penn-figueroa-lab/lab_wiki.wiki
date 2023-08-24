@@ -15,10 +15,15 @@ Now the installations
 ```
 roslaunch realsense2_camera demo_pointcloud.launch
 ```
+The purpose of running the depth stream is to see that you get the checkerboard (or any other target you have) within the camera's field of view (will be useful in calibration later). 
 - moveit 1.0 - You can install that through [here](https://moveit.ros.org/install/) 
 - Panda_moveit_ctrl - It is a third party library, you can download it [here](https://github.com/ChirikjianLab/panda_moveit_ctrl)
 - franka_ros_interface - It is built upon franka_ros to provide low level control, download from [here](https://github.com/justagist/franka_ros_interface)
+- [Note]: It can happen that panda_moveit_config may not be generated when you created the move_it. If so clone and install from [here](https://github.com/ros-planning/panda_moveit_config). It has an important launch file for the purpose of interfacing with the franka. 
+- calibration_toolbox - This is the repository linked above, clone it (do it from [here](https://github.com/hongtaowu67/calibration_toolbox))
 
-The purpose of running the depth stream is to see that you get the checkerboard (or any other target you have) within the camera's field of view (will be useful in calibration later). 
+## Intrinsic Calibration
+
+
 
 
