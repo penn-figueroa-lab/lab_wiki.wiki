@@ -1,4 +1,6 @@
-# Intrinsic Calibration
+#Camera Calibration
+
+# Getting the ground work ready
 
 The repository to be used for this purpose is going to be 
 [Repository](https://github.com/hongtaowu67/calibration_toolbox)
@@ -7,8 +9,9 @@ We are going to use the Checkerboard for calibration and not aruco markers - how
 
 Now the installations
 - libfranka and franka_ros - please install them from [here](https://frankaemika.github.io/docs/installation_linux.html)
-- ROS wrapper for realsense - install it from the step 1 over [here](https://github.com/IntelRealSense/realsense-ros/tree/ros1-legacy). After installing the realsense - do check the working of the depth stream  using the code
+- ROS wrapper for realsense - install it from the step 1 over [here](https://github.com/IntelRealSense/realsense-ros/tree/ros1-legacy). After installing the realsense - do check the working of the depth stream  using the code from [here](https://dev.intelrealsense.com/docs/pointcloud-visualization)
 ```
 roslaunch realsense2_camera demo_pointcloud.launch
 ```
-from [here](https://dev.intelrealsense.com/docs/pointcloud-visualization)
+The purpose of running the depth stream is to see that you get the checkerboard (or any other target you have) within the camera's field of view (will be useful in calibration later). 
+
