@@ -44,7 +44,9 @@ Few points to note regarding this
 
 ### Collecting the data
 - close the demo point cloud, and run the following 
-```roslaunch realsense2_camera rs_camera.launch```
+```
+roslaunch realsense2_camera rs_camera.launch
+```
 - for the package calibration_toolbox in ```scripts\calib_collector_server_node``` specify the 
   - ```target```: chessboard
   - ```calib_points_file```:set the file location where you added all the points 
@@ -105,3 +107,4 @@ The other obvious check is that the point cloud registered with this calibration
 
 
 
+Contributor: Zeeshan Ul Islam 
