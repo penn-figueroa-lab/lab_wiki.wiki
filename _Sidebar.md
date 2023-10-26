@@ -4,6 +4,7 @@
   * [Computers in the Lab](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Computers-in-the-Lab)
   * [Franka](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Franka)
   * [Kuka](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Kuka)
+  * [Scout 2.0](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Scout-2.0)
   * [OptiTrack](https://github.com/penn-figueroa-lab/lab_wiki/wiki/OptiTrack)
   * [RealSense D435 Camera](https://github.com/penn-figueroa-lab/lab_wiki/wiki/RealSense-D435-Camera)
   * [RealSense D405 Camera](https://github.com/penn-figueroa-lab/lab_wiki/wiki/RealSense-D405-Camera)
