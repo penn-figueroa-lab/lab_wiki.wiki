@@ -13,3 +13,5 @@ The wiki contains the following sections:
 | Code          | Useful code snippets, classes, and GitHub repos |
 | Resources     | List of textbooks, chapters, surveys, papers recommended for research in the lab |
 | Projects      | Ongoing lab projects |
+
+The lab's Google Drive: https://drive.google.com/drive/folders/14uqP5tCEHS5plEVwbTEBPFd-fyYuCy55?usp=sharing
