@@ -9,7 +9,7 @@
 | figueroa-lab7     | EEG + GPU Computing | Windows 11/Ubuntu 20.4, DELL XPS, Nvidia RTX 3090 |
 | figueroa-lab11     | Franka Round Table | Windows 11/Ubuntu 20.4 RT, Intel NUC13 Pro, i7|
 
-### Lab Computer Rules / Advice
+### Lab Computer Rules / Advices
 - Please don't upgrade Nvidia drivers or CUDA libraries on any computer. 
 - When you use the Franka Robot on the Round Table, please use the **figueroa-lab11** computer for control
 - Please don't change the IP address on **figueroa-lab4** as it might affect the usage of OptiTrack
