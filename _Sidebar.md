@@ -25,6 +25,7 @@
 
   * [Real Time Kernel Patch in Ubuntu](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Real-Time-Kernel-Patch-in-Ubuntu)
   * [Franka 3 - Safety Configurations](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Franka-Production-3---Error-due-to-safety-configurations)
+  * [ROS Multiple Machines](https://github.com/penn-figueroa-lab/lab_wiki/wiki/ROS-Multiple-Machines)
   * [Git Introduction and Setup - External](https://github.com/epfl-lasa/wiki/wiki/Git-Introduction-and-Setup)
   * [General Coding Tips - External](https://github.com/epfl-lasa/wiki/wiki/Code)
   * [Git Best Practices - External](https://github.com/epfl-lasa/wiki/wiki/Git-Best-Practices)
