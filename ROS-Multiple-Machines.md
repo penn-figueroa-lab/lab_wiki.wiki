@@ -12,7 +12,7 @@
 ```export ROS_MASTER_URI=http://10.42.0.1:11311/```
 ```export ROS_IP=10.42.0.2```
 ```export ROS_HOSTNAME=ros_master```
-Ensure that only the ```ROS_IP``` corresponds to the client
+Ensure that only the ```ROS_IP``` corresponds to the client, also bashrc must be edited for every PC ```USER```.
 3. For all PCs, to /etc/hosts add ```sudo gedit /etc/hosts```:
 ```10.42.0.1   ros_master```
 
