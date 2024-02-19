@@ -36,8 +36,8 @@ If the robot reaches the joint limits or safety limits, do the following steps t
 3. Activate back to the original mode
 
 
-#### KRC Recovery
-Sometimes the robot could enter serious software errors that cannot be recovered easily. One option to fix this is to reinstall a clean OS for the controller box (warning: this will remove everything installed on the controller box).
+## KRC Recovery
+Sometimes, the robot could enter serious software errors that cannot be recovered easily. One option to fix this is to reinstall a clean OS for the controller box (warning: this will remove everything installed on the controller box).
 
 The steps are generally the same for iiwa7 and iiwa14 (with different versions for the software):
 1. Get the KUKA recovery USB 4.0 (it is stored in the KUKA package box in the lab)
