@@ -34,3 +34,23 @@ If the robot reaches the joint limits or safety limits, do the following steps t
 1. Activate ``KRF`` mode (turn the key right, select KRF, turn the key left)
 2. Hold the enabling switch and manually control the joint back to normal position
 3. Activate back to the original mode
+
+
+#### KRC Recovery
+Sometimes the robot could enter serious software errors that cannot be recovered easily. One option to fix this is to reinstall a clean OS for the controller box (warning: this will remove everything installed on the controller box).
+
+The steps are generally the same for iiwa7 and iiwa14 (with different versions for the software):
+1. Get the KUKA recovery USB 4.0 (it is stored in the KUKA package box in the lab)
+2. Download the recovery images on Google Drive (please ask for access about this)
+3. Place the recovery images in the KUKA recovery USB **Image** folder
+4. Configure the recovery USB by running the recovery.exe
+   - Set to "silent" mode for the recovery
+   - Specify the image name (e.g. ImageC.wim)
+5. Save the configuration
+6. Plug the recovery USB into the controller box
+7. Start the controller box, it should boot with the recovery USB
+8. After finishing, you will get a barebone SunriseOS.basisImage. You will need to install the software with the Sunrise Workbench software (1.11 for iiwa7 and 1.17 for iiwa14).
+9. Done
+
+
+
