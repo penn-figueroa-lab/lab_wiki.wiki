@@ -8,6 +8,7 @@
   * [OptiTrack](https://github.com/penn-figueroa-lab/lab_wiki/wiki/OptiTrack)
   * [RealSense D435 Camera](https://github.com/penn-figueroa-lab/lab_wiki/wiki/RealSense-D435-Camera)
   * [RealSense D405 Camera](https://github.com/penn-figueroa-lab/lab_wiki/wiki/RealSense-D405-Camera)
+  * [SICK Multiscan 100 LiDAR](https://github.com/penn-figueroa-lab/lab_wiki/wiki/SICK-Multiscan-100-LiDAR)
   * [Robotiq Force Torque Sensors](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Robotiq-Force-Torque-Sensors)
   * [Robotiq Gripper](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Robotiq-Gripper)
   * [SAKE EZGripper](https://github.com/penn-figueroa-lab/lab_wiki/wiki/SAKE-EZGripper)
