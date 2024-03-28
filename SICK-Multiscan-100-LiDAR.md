@@ -1,1 +1,1 @@
-Coming Soon
+Follow instructions on the [SICK scan xd for ROS1](https://github.com/SICKAG/sick_scan_xd/blob/develop/INSTALL-ROS1.md#build-on-linux-ros1) to install the ROS package for the LiDAR.
