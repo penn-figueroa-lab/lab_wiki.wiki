@@ -5,8 +5,8 @@
 | figueroa-lab3      | KUKA | Ubuntu 20.4, Lenovo Legion T7, i7, NVIDIA RTX 3070 | 
 | figueroa-lab4      | Optitrack + KUKA Sunrise | Windows 11, i7, NVIDIA RTX 3070 | 
 | figueroa-lab5     | GPU computing | Ubuntu 20.4, Lenovo Legion T7 i9, NVIDIA RTX 3080 | 
-| figueroa-lab6     | GPU processing/simulation | Ubuntu 20.4, DELL XPS, NVIDIA RTX 3090 |
-| figueroa-lab7     | EEG + GPU Computing | Windows 11/Ubuntu 20.4, DELL XPS, NVIDIA RTX 3090 |
+| figueroa-lab6     | GPU processing/simulation | Ubuntu 20.4, DELL XPS, NVIDIA RTX 3090 Ti|
+| figueroa-lab7     | EEG + GPU Computing | Windows 11/Ubuntu 20.4, DELL XPS, NVIDIA RTX 3090 Ti|
 | figueroa-lab11     | Franka Round Table | Windows 11/Ubuntu 20.4 RT, Intel NUC13 Pro, i7|
 
 ### Lab Computer Rules / Advice
