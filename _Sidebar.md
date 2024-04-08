@@ -19,7 +19,7 @@
   <summary>Software</summary>
 
   * [ROS-Pybullet interface](https://github.com/penn-figueroa-lab/lab_wiki/wiki/ROS-Pybullet-interface)
-  * [Speechify]()
+  * [Speechify](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Speechify-(AI-Text-to-Audio))
 
 
   <summary>Tutorials</summary>
