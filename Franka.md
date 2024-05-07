@@ -16,7 +16,12 @@ Install [libfranka](https://github.com/frankaemika/libfranka) C++ library.
 ### Step 2: franka_ros
 Install [franka_ros](https://github.com/frankaemika/franka_ros) which is the ROS wrapper for libfranka. 
 * Recommended installation from source, follow instructions [here](https://frankaemika.github.io/docs/installation_linux.html)
-  
+
+### Important: For every new account you create on the lab computer, please add the account to the real-time group for robots to run
+```
+sudo usermod -a -G realtime $(whoami)
+```
+Reboot
 
 ## Using Franka
 1. Make sure PC is booted in Ubuntu 20 RT kernel [5.13.1-rt10] (See [PC Setup](#pc-setup))
