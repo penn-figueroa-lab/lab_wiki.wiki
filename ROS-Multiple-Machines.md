@@ -26,3 +26,6 @@ Ensure that only the ```ROS_IP``` corresponds to the client, also bashrc must be
 - On network PC run ```rviz``` add image or pointcloud topic to visualize or ```rostopic echo``` corresponding topic 
 
 
+## Debug
+If you can ping between the machines but cannot run roslaunch with this setup, trying removing ```export ROS_HOSTNAME=ros_master```
+
