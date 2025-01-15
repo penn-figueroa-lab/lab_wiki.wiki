@@ -1,4 +1,4 @@
-**TODO**: These are instructions that I wrote for an older version of the gripper at MIT, must be verified and tested.
+ These are instructions for a older version of Gripper. New version *noetic* is on the bottom.
 
 ## Robotiq Gripper
 The robotiq gripper is controlled over tcp with a regular network cable to the controller. You can set gripping force, speed etc. 
@@ -61,4 +61,11 @@ More details can be found
 The serial number of our gripper is: ?????. 
 We have the modbus/tcp version of the control box. 
 drivers and online documentation can be found at [Robotiq's support site](http://support.robotiq.com)
+
+
+# Noetic Installation Instruction
+1. https://github.com/TAMS-Group/robotiq put everything under ws/src
+1. rosdep install --from-paths src --ignore-src -r -y && catkin_make
+1. http://wiki.ros.org/robotiq/Tutorials/Control%20of%20a%202-Finger%20Gripper%20using%20the%20Modbus%20RTU%20protocol%20%28ros%20kinetic%20and%20newer%20releases%29
+
 
