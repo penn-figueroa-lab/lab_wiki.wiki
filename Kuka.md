@@ -45,7 +45,8 @@ The steps are generally the same for iiwa7 and iiwa14 (with different versions f
 3. Place the recovery images in the KUKA recovery USB **Image** folder
 4. Configure the recovery USB by running the recovery.exe
    - Set to "silent" mode for the recovery
-   - Specify the image name (e.g. ImageC.wim)
+   - Choose the Restore option
+   - Specify the image name (e.g. ImageC.wim (Do not change (Just have ImageC.wim))
 5. Save the configuration
 6. Plug the recovery USB into the controller box
 7. Start the controller box, it should boot with the recovery USB
