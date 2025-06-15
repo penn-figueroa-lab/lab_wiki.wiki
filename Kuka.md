@@ -56,9 +56,9 @@ The steps are generally the same for iiwa7 and iiwa14 (with different versions f
 ## Sunrise Software Installation (IIWA7)
 1. Install sunrise workbench software (**1.11**). It is available on lab's google drive, or ask Tianyu
 2. In SafetyConfiguration.sconf, go to Customer PSM
-* remove every default safety measure, 
-* add soft joint limits for each axis,
-* add max cartesian velocity
+> * remove every default safety measure, 
+> * add soft joint limits for each axis,
+> * add max cartesian velocity
 
 ![image](https://github.com/user-attachments/assets/2d6008ae-c1a6-4704-a6db-08bcedae13ab)
 
