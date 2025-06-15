@@ -55,11 +55,21 @@ The steps are generally the same for iiwa7 and iiwa14 (with different versions f
 
 ## Sunrise Software Installation (IIWA7)
 1. Install sunrise workbench software (**1.11**). It is available on lab's google drive, or ask Tianyu
-2. In SafetyConfiguration.sconf, go to Customer PSM
-> * remove every default safety measure, 
-> * add soft joint limits for each axis,
-> * add max cartesian velocity
-
+2. Plug the ethernet to windows PC (use x66 and not the KONI port)
+3. In sunrise workbench, go to StationSetup.cat
+   - Add everything you need
+   - But you must check all the FRI item, Safe Operation, and Human Robot Collaboration (this allow you to have more instances when adding joint limits in the next step)
+![image](https://github.com/user-attachments/assets/b27822f2-ffa5-4d04-b687-a4e34c7481a4)
+4. In SafetyConfiguration.sconf, go to Customer PSM
+   - remove every default safety measure, 
+   - add soft joint limits for each axis,
+   - add max cartesian velocity
 ![image](https://github.com/user-attachments/assets/2d6008ae-c1a6-4704-a6db-08bcedae13ab)
+5. Go to configuration and set the IP (by default, you don't have to change anything)
+![image](https://github.com/user-attachments/assets/b69a7f0e-9264-415b-80e5-72c8d2094e3d)
+6. Go to installation, press install, when it ask to reboot, press ok. The controller will shut down and reboot. Wait until it complete before synchronizing (press synchronize button on the top of the sunrise workbench app, just below the search button).
+![image](https://github.com/user-attachments/assets/72c5d81c-e473-4ca7-92dd-14e099aaf8b3)
+7. Done
+
 
 
