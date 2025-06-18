@@ -51,5 +51,5 @@
 
   <summary>Lab Business</summary>
 
-  * [Purchasing](https://github.com/penn-figueroa-lab/intent-capability-hri)
+  * [Purchasing](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Purchasing)
 
