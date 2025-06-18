@@ -49,7 +49,7 @@
   * [Safety in Robotics & HRI](https://github.com/penn-figueroa-lab/lab_wiki/wiki/Safety-in-Robotics-&-HRI)
   * [DS for Learning & Control]()
 
-  <summary>Projects</summary>
+  <summary>Lab Business</summary>
 
-  * [Intent- and Capability-Aware HRI](https://github.com/penn-figueroa-lab/intent-capability-hri)
+  * [Purchasing](https://github.com/penn-figueroa-lab/intent-capability-hri)
 
