@@ -35,6 +35,8 @@ If the robot reaches the joint limits or safety limits, do the following steps t
 2. Hold the enabling switch and manually control the joint back to normal position
 3. Activate back to the original mode
 
+- If ``KRF`` doesn't appear for the IIWA 14, unmaster the joint to trigger ``KRF``.
+- Password for touch-pad is ``ARGUS``.
 
 ## KRC Recovery
 Sometimes, the robot could enter serious software errors that cannot be recovered easily. One option to fix this is to reinstall a clean OS for the controller box (warning: this will remove everything installed on the controller box).
